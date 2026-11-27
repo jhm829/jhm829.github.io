@@ -1,3 +1,23 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "id": "5a9262b1-bdd",
+      "title": "MapNews",
+      "category": "Python",
+      "summary": "뉴스들을 지도에서 어떤 유형의 사건이 발생했는지 어디에서 발생했는지 표시해줍니다.",
+      "description": "",
+      "repoUrl": "https://github.com/pachir1su/MapNews",
+      "demoUrl": "",
+      "tech": [],
+      "image": "",
+      "attachments": [
+        {
+          "name": "5조 - MapNews_최종발표_수정본.pptx",
+          "url": "uploads/5a9262b1-bdd/1795753773429-viikah-5조_-_MapNews_최종발표_수정본.pptx"
+        }
+      ],
+      "createdAt": "2026-11-27T04:29:33.428Z",
+      "updatedAt": "2026-11-27T04:29:33.428Z"
+    }
+  ]
 }
