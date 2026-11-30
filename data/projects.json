@@ -5,19 +5,28 @@
       "title": "MapNews",
       "category": "Python",
       "summary": "뉴스들을 지도에서 어떤 유형의 사건이 발생했는지 어디에서 발생했는지 표시해줍니다.",
-      "description": "",
+      "description": "MapNews는 뉴스 기사와 사건 발생 지역을 지도 위에서 한눈에 확인할 수 있도록 개발한 프로그램입니다. RSS를 통해 뉴스 기사를 수집하고, 기사 내용을 분석하여 사건 발생 지역과 유형을 분류한 후 지도에 시각화합니다. 사용자는 지역별 뉴스를 탐색하고 기사 상세 내용을 확인할 수 있습니다.\n\n이번 프로젝트에서 지도 시각화를 담당하였으며, geopy를 활용한 지역명의 위도·경도 변환과 Folium을 활용한 지도 표시 기능을 구현하였습니다.\n\n개발 과정에서 팀원들의 코드 병합과 데이터 연동 문제를 해결하며 GitHub를 활용한 협업의 중요성을 배웠습니다. 향후에는 지역 좌표 변환의 정확도를 높이고 지도 시각화 기능을 개선하고자 합니다.\n\n프로그램의 실행 방법 및 핵심 알고리즘에 대한 자세한 설명은 첨부된 프로젝트 보고서와 GitHub 저장소에서 확인할 수 있습니다.",
       "repoUrl": "https://github.com/pachir1su/MapNews",
       "demoUrl": "",
-      "tech": [],
-      "image": "",
+      "tech": [
+        "Python",
+        "RSS",
+        "Gemini API",
+        "geopy",
+        "Folium",
+        "PySide6",
+        "JSON",
+        "Git / GitHub"
+      ],
+      "image": "uploads/5a9262b1-bdd/1796041445063-uhsmwc-mapnews_사진.png",
       "attachments": [
         {
-          "name": "5조 - MapNews_최종발표_수정본.pptx",
-          "url": "uploads/5a9262b1-bdd/1795753773429-viikah-5조_-_MapNews_최종발표_수정본.pptx"
+          "name": "MapNews-report.md",
+          "url": "uploads/5a9262b1-bdd/1796041447748-t8biyr-MapNews-report.md"
         }
       ],
       "createdAt": "2026-11-27T04:29:33.428Z",
-      "updatedAt": "2026-11-27T04:29:33.428Z"
+      "updatedAt": "2026-11-30T12:24:05.062Z"
     }
   ]
 }
